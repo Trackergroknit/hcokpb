@@ -1,0 +1,17 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# secrets
+.env
+
+# environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.ruff_cache/
+
+# OS
+.DS_Store
+
+# everything the tool downloads or produces lives under data/
+data/
